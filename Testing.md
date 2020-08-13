@@ -4,7 +4,7 @@
 
 - **All Tests Should Be Designed Against The CI user_variables file**
 - For user_variables.py file, CircleCI will use the mockserver.py file inside .circleci
-- The Cluster to test against is called 'mockserver1' and the tenant to test against is 'mockserver2'
+- The Cluster to test against is called 'mockserver1' and the tenant to test against is 'tenant1'
 
 ## Testing Tools
 - CricleCI and Github Actions are currently set up to run automated tests on pushes and Pull Requests
